@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openscience-guard"
+version = "0.1.1"
+description = "Transparent reference metadata and retraction checks for scientific research"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+classifiers = ["Development Status :: 3 - Alpha", "Topic :: Scientific/Engineering", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+openscience-guard = "openscience_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "tool_version": "0.1.1",
+  "mode": "synthetic_demo",
+  "checked_at_utc": "2026-12-04T23:37:18.185885+00:00",
+  "summary": {
+    "total": 5,
+    "found": 3,
+    "not_found": 1,
+    "unavailable": 0,
+    "invalid": 1,
+    "with_alerts": 2
+  },
+  "results": [
+    {
+      "identifier": "10.1234/example-a",
+      "kind": "doi",
+      "source": "Crossref",
+      "status": "found",
+      "title": "Example A",
+      "title_match": "match",
+      "alerts": [],
+      "evidence": [],
+      "detail": "Metadata found; absence of alerts does not establish validity or non-retraction."
+    },
+    {
+      "identifier": "10.1234/example-b",
+      "kind": "doi",
+      "source": "Crossref",
+      "status": "found",
+      "title": "Example B",
+      "title_match": "different",
+      "alerts": [
+        "retraction_reported",
+        "title_mismatch_review"
+      ],
+      "evidence": [
+        {
+          "field": "updated-by",
+          "type": "retraction",
+          "notice_doi": "10.1234/notice",
+          "reported_by": "synthetic"
+        }
+      ],
+      "detail": "Metadata found; absence of alerts does not establish validity or non-retraction."
+    },
+    {
+      "identifier": "10.1234/missing",
+      "kind": "doi",
+      "source": "Crossref",
+      "status": "not_found",
+      "title": null,
+      "title_match": "not_checked",
+      "alerts": [],
+      "evidence": [],
+      "detail": "Synthetic missing record"
+    },
+    {
+      "identifier": "123",
+      "kind": "pmid",
+      "source": "PubMed",
+      "status": "found",
+      "title": "Example C",
+      "title_match": "not_checked",
+      "alerts": [
+        "retraction_reported"
+      ],
+      "evidence": [
+        {
+          "field": "PublicationType",
+          "value": "retracted publication"
+        }
+      ],
+      "detail": "Metadata found; absence of alerts does not establish validity or non-retraction."
+    },
+    {
+      "identifier": "invalid",
+      "kind": "doi",
+      "source": "Crossref",
+      "status": "invalid",
+      "title": null,
+      "title_match": "not_checked",
+      "alerts": [],
+      "evidence": [],
+      "detail": "Expected a DOI such as 10.1234/example"
+    }
+  ],
+  "limitations": "Index metadata only. No claim verification, no medical advice, no proof of absence of retraction. Not-found may reflect index coverage."
+}
